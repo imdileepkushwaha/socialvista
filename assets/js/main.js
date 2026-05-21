@@ -1,7 +1,22 @@
 document.addEventListener('DOMContentLoaded', () => {
-    // ── AOS ──
+    // ── AOS (disabled on mobile — content shows instantly) ──
     if (typeof AOS !== 'undefined') {
-        AOS.init({ duration: 700, once: true, offset: 60, easing: 'ease-out-cubic' });
+        AOS.init({
+            duration: 700,
+            once: true,
+            offset: 80,
+            easing: 'ease-out-cubic',
+            anchorPlacement: 'top-bottom',
+            disable: 'mobile'
+        });
+
+        const refreshAOS = () => {
+            if (typeof AOS !== 'undefined') AOS.refresh();
+        };
+
+        window.addEventListener('load', refreshAOS);
+        window.addEventListener('resize', refreshAOS);
+        window.addEventListener('orientationchange', () => setTimeout(refreshAOS, 350));
     }
 
     // ── Swiper sliders ──
@@ -113,6 +128,10 @@ document.addEventListener('DOMContentLoaded', () => {
                             behavior: 'smooth'
                         });
                         window.history.pushState(null, null, hash);
+
+                        if (typeof AOS !== 'undefined') {
+                            setTimeout(() => AOS.refresh(), 700);
+                        }
                         
                         // Also close mobile menu if open
                         const hamburger = document.getElementById('hamburgerBtn');

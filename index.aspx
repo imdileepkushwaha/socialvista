@@ -12,6 +12,38 @@
         <div class="glow glow-1"></div>
         <div class="glow glow-2"></div>
         <div class="glow glow-3"></div>
+        <div class="hero-brand-orb hero-brand-orb--1"></div>
+        <div class="hero-brand-orb hero-brand-orb--2"></div>
+        <div class="hero-brand-orb hero-brand-orb--3"></div>
+        <div class="hero-brand-orb hero-brand-orb--4"></div>
+        <div class="hero-brand-orb hero-brand-orb--5"></div>
+        <div class="hero-deco-particle hero-deco-particle--1"></div>
+        <div class="hero-deco-particle hero-deco-particle--2"></div>
+        <div class="hero-deco-particle hero-deco-particle--3"></div>
+        <div class="hero-deco-particle hero-deco-particle--4"></div>
+        <div class="hero-deco-particle hero-deco-particle--5"></div>
+        <div class="hero-deco-particle hero-deco-particle--6"></div>
+        <div class="hero-deco-particle hero-deco-particle--7"></div>
+        <div class="hero-deco-particle hero-deco-particle--8"></div>
+        <div class="hero-deco-particle hero-deco-particle--9"></div>
+        <div class="hero-brand-orb hero-brand-orb--6"></div>
+        <div class="hero-brand-orb hero-brand-orb--7"></div>
+        <div class="hero-geo-deco hero-geo-deco--ring"></div>
+        <div class="hero-geo-deco hero-geo-deco--ring-left"></div>
+        <div class="hero-geo-deco hero-geo-deco--diamond"></div>
+        <div class="hero-geo-deco hero-geo-deco--diamond-left"></div>
+        <div class="hero-geo-deco hero-geo-deco--triangle"></div>
+        <div class="hero-geo-deco hero-geo-deco--triangle-left"></div>
+        <div class="hero-geo-deco hero-geo-deco--dots">
+            <span></span><span></span><span></span>
+            <span></span><span></span><span></span>
+            <span></span><span></span><span></span>
+        </div>
+        <div class="hero-geo-deco hero-geo-deco--dots-right">
+            <span></span><span></span><span></span>
+            <span></span><span></span><span></span>
+            <span></span><span></span><span></span>
+        </div>
     </div>
     <div class="hero-grid-bg"></div>
     <div class="hero-particles" id="heroParticles"></div>
@@ -203,27 +235,27 @@
                 <h5>AI-Powered Analytics</h5>
                 <p>Our intelligent algorithms analyze millions of data points in real-time to give you the edge in every trade.</p>
             </div>
-            <div class="svc-card" data-aos="fade-up" data-aos-delay="80">
+            <div class="svc-card" data-aos="fade-up" data-aos-delay="20">
                 <div class="svc-icon" style="background:rgba(var(--secondary-rgb),0.1);color:var(--secondary);"><i class="fa-solid fa-bolt-lightning"></i></div>
                 <h5>Instant Execution</h5>
                 <p>Sub-millisecond trade execution ensures you never miss a market opportunity. Speed is our superpower.</p>
             </div>
-            <div class="svc-card" data-aos="fade-up" data-aos-delay="160">
+            <div class="svc-card" data-aos="fade-up" data-aos-delay="40">
                 <div class="svc-icon" style="background:rgba(16,185,129,0.1);color:var(--emerald);"><i class="fa-solid fa-shield-halved"></i></div>
                 <h5>Bank-Grade Security</h5>
                 <p>256-bit encryption, 2FA, and cold wallet storage keep your assets safe. Your security is our top priority.</p>
             </div>
-            <div class="svc-card" data-aos="fade-up" data-aos-delay="240">
+            <div class="svc-card" data-aos="fade-up" data-aos-delay="80">
                 <div class="svc-icon" style="background:rgba(245,158,11,0.1);color:var(--gold);"><i class="fa-solid fa-chart-pie"></i></div>
                 <h5>Portfolio Manager</h5>
                 <p>Track, analyze, and optimize your portfolio performance with our advanced dashboard and reporting tools.</p>
             </div>
-            <div class="svc-card" data-aos="fade-up" data-aos-delay="320">
+            <div class="svc-card" data-aos="fade-up" data-aos-delay="160">
                 <div class="svc-icon" style="background:rgba(var(--accent-rgb),0.1);color:var(--accent);"><i class="fa-solid fa-bell"></i></div>
                 <h5>Smart Alerts</h5>
                 <p>Set custom price alerts and get notified instantly via push, email, or SMS when markets move your way.</p>
             </div>
-            <div class="svc-card" data-aos="fade-up" data-aos-delay="400">
+            <div class="svc-card" data-aos="fade-up" data-aos-delay="320">
                 <div class="svc-icon" style="background:rgba(236,72,153,0.1);color:#ec4899;"><i class="fa-solid fa-graduation-cap"></i></div>
                 <h5>Trading Academy</h5>
                 <p>Access 500+ hours of expert courses and live webinars. From beginner basics to advanced strategies.</p>
@@ -319,6 +351,27 @@
 <section class="cta-section">
     <div class="cta-container">
         <div class="cta-box" data-aos="zoom-in">
+            <div class="cta-bg-effects">
+                <div class="cta-brand-orb cta-brand-orb--1"></div>
+                <div class="cta-brand-orb cta-brand-orb--2"></div>
+                <div class="cta-brand-orb cta-brand-orb--3"></div>
+                <div class="cta-brand-orb cta-brand-orb--4"></div>
+                <div class="cta-deco-particle cta-deco-particle--1"></div>
+                <div class="cta-deco-particle cta-deco-particle--2"></div>
+                <div class="cta-deco-particle cta-deco-particle--3"></div>
+                <div class="cta-deco-particle cta-deco-particle--4"></div>
+                <div class="cta-deco-particle cta-deco-particle--5"></div>
+                <div class="cta-geo-deco cta-geo-deco--ring"></div>
+                <div class="cta-geo-deco cta-geo-deco--ring-left"></div>
+                <div class="cta-geo-deco cta-geo-deco--diamond"></div>
+                <div class="cta-geo-deco cta-geo-deco--diamond-left"></div>
+                <div class="cta-geo-deco cta-geo-deco--triangle"></div>
+                <div class="cta-geo-deco cta-geo-deco--dots">
+                    <span></span><span></span><span></span>
+                    <span></span><span></span><span></span>
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
             <div class="cta-icons">
                 <div class="cta-icon cta-icon-1"><i class="fab fa-bitcoin"></i></div>
                 <div class="cta-icon cta-icon-2"><i class="fab fa-ethereum"></i></div>

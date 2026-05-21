@@ -49,7 +49,7 @@
     <nav class="navbar-sv" id="mainNavbar">
         <div class="nav-inner">
             <a href="index.aspx" class="nav-logo">
-                <img src="assets/images/logo/socialvistalogo.png" alt="Social Vista">
+                <img src="assets/images/logo/logo-sv.png" alt="Social Vista">
                 
             </a>
             <ul class="nav-links">
@@ -92,7 +92,7 @@
         <a href="index.aspx#faq">Faq's</a>
         <a href="index.aspx#articles">Articles</a>
         <a href="Login.aspx">Sign In</a>
-        <a href="Register.aspx" class="btn-nav-signup">Get Started →</a>
+        <a href="Register.aspx" class="btn-nav-signup">Get Started <i class="fa-solid fa-arrow-right" style="font-size:0.75rem;margin-left:4px;"></i></a>
     </div>
 
     
