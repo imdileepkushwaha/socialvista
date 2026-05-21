@@ -130,3 +130,30 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 });
+
+// ── Google Translate Custom Trigger ──
+window.translatePage = function(langCode) {
+    // Set the language in our custom dropdown UI (update active class)
+    const links = document.querySelectorAll('.lang-dropdown a');
+    links.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('onclick') && link.getAttribute('onclick').includes(langCode)) {
+            link.classList.add('active');
+            // update the button text to show selected lang code
+            const btn = document.querySelector('.lang-btn');
+            if(btn) {
+                btn.innerHTML = `<i class="fa-solid fa-globe"></i> ${langCode.toUpperCase()} <i class="fa-solid fa-chevron-down arrow-icon"></i>`;
+            }
+        }
+    });
+
+    // Find the hidden Google Translate select and trigger change
+    const select = document.querySelector('.goog-te-combo');
+    if (select) {
+        select.value = langCode;
+        select.dispatchEvent(new Event('change'));
+    } else {
+        // If the widget hasn't loaded yet, try again in 500ms
+        setTimeout(() => translatePage(langCode), 500);
+    }
+};

@@ -61,6 +61,19 @@
         <a href="index.aspx#articles">Articles</a>
             </ul>
             <div class="nav-actions">
+                <!-- Language Dropdown -->
+                <div class="lang-selector">
+                    <button type="button" class="lang-btn">
+                        <i class="fa-solid fa-globe"></i> EN <i class="fa-solid fa-chevron-down arrow-icon"></i>
+                    </button>
+                    <div class="lang-dropdown">
+                        <a href="javascript:void(0)" onclick="translatePage('en')" class="active"><img src="https://flagcdn.com/w20/us.png" alt="English"> English</a>
+                        <a href="javascript:void(0)" onclick="translatePage('es')"><img src="https://flagcdn.com/w20/es.png" alt="Spanish"> Espa&#241;ol</a>
+                        <a href="javascript:void(0)" onclick="translatePage('hi')"><img src="https://flagcdn.com/w20/in.png" alt="Hindi"> &#2361;&#2367;&#2344;&#2381;&#2342;&#2368;</a>
+                        <a href="javascript:void(0)" onclick="translatePage('de')"><img src="https://flagcdn.com/w20/de.png" alt="German"> Deutsch</a>
+                    </div>
+                </div>
+
                 <a href="Login.aspx" class="btn-nav-login">Sign In</a>
                 <a href="Register.aspx" class="btn-nav-signup">Get Started <i class="fa-solid fa-arrow-right" style="font-size:0.75rem;margin-left:4px;"></i></a>
             </div>
@@ -111,6 +124,15 @@
     <!-- AOS -->
     <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+
+    <!-- Google Translate (Hidden) -->
+    <div id="google_translate_element" style="display:none;"></div>
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({ pageLanguage: 'en', autoDisplay: false }, 'google_translate_element');
+        }
+    </script>
+    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
     <script src="assets/js/main.js"></script>
 
