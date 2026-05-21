@@ -1,0 +1,137 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeFile="User.Master.cs" Inherits="socialvista.user.UserMaster" %>
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><asp:ContentPlaceHolder ID="TitleContent" runat="server">User Dashboard - SocialVista</asp:ContentPlaceHolder></title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome 6.5 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <!-- Custom User CSS -->
+    <link rel="stylesheet" href="assets/css/user-style.css">
+
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server"></asp:ContentPlaceHolder>
+</head>
+<body class="dashboard-body">
+    <form id="mainForm" runat="server">
+        <div class="dashboard-wrapper">
+            
+            <!-- ── SIDEBAR ── -->
+            <aside class="sidebar" id="sidebar">
+                <div class="sidebar-header">
+                    <div class="brand-logo">SocialVista</div>
+                    <button type="button" class="btn-close-sidebar d-md-none" id="closeSidebar">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+
+                <div class="user-profile-sm">
+                    <img src="../assets/images/about_social_vista.png" alt="Avatar" class="avatar">
+                    <div class="user-info">
+                        <h5>Alex Trader</h5>
+                        <span>Premium Member</span>
+                    </div>
+                </div>
+
+                <nav class="sidebar-nav">
+                    <ul>
+                        <li class="nav-label">Main Menu</li>
+                        <li>
+                            <a href="index.aspx" class="active">
+                                <i class="fa-solid fa-border-all"></i>
+                                <span>Dashboard</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fa-solid fa-chart-pie"></i>
+                                <span>Portfolio</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                                <span>Transactions</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fa-solid fa-chart-line"></i>
+                                <span>Markets</span>
+                            </a>
+                        </li>
+
+                        <li class="nav-label mt-4">Settings</li>
+                        <li>
+                            <a href="#">
+                                <i class="fa-regular fa-user"></i>
+                                <span>Profile</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fa-solid fa-shield-halved"></i>
+                                <span>Security</span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <div class="sidebar-footer">
+                    <a href="../Login.aspx" class="btn-logout">
+                        <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                        <span>Logout</span>
+                    </a>
+                </div>
+            </aside>
+
+            <!-- ── MAIN PANEL ── -->
+            <div class="main-panel">
+                
+                <!-- ── TOPBAR ── -->
+                <header class="topbar">
+                    <div class="topbar-left">
+                        <button type="button" class="btn-menu" id="toggleSidebar">
+                            <i class="fa-solid fa-bars"></i>
+                        </button>
+                        <div class="search-bar">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                            <input type="text" placeholder="Search markets, transactions...">
+                        </div>
+                    </div>
+                    
+                    <div class="topbar-right">
+                        <div class="topbar-action">
+                            <button type="button" class="btn-icon">
+                                <i class="fa-regular fa-bell"></i>
+                                <span class="badge">3</span>
+                            </button>
+                        </div>
+                        <div class="topbar-action profile-dropdown">
+                            <img src="../assets/images/about_social_vista.png" alt="Profile" class="topbar-avatar">
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+                    </div>
+                </header>
+
+                <!-- ── PAGE CONTENT ── -->
+                <main class="content-area">
+                    <asp:ContentPlaceHolder ID="MainContent" runat="server"></asp:ContentPlaceHolder>
+                </main>
+
+            </div>
+        </div>
+
+        <!-- Custom User JS -->
+        <script src="assets/js/user-script.js"></script>
+        <asp:ContentPlaceHolder ID="ScriptsContent" runat="server"></asp:ContentPlaceHolder>
+    </form>
+</body>
+</html>
